@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+@import "flowbite/src/themes/default";
+@import url('https://fonts.googleapis.com/css2?family=Dosis:wght@200..800&family=Lora:ital,wght@0,400..700;1,400..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import "tailwindcss";
+
+/* Add the Flowbite plugin */
+@plugin "flowbite/plugin";
+
+/* Tell Tailwind where to look for Flowbite classes */
+@source "../node_modules/flowbite";
+
+@theme {
+  --font-sans: "Roboto Mono", monospace;
+}
+/* @layer components{
+    .heading{
+        @apply text-5xl font-bold text-indigo-500;
+    }
+    .heading_line{
+        @apply bg-indigo-500 py-px w-12; 
+    }
+}
+     @tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@layer components {
+    .heading {
+        font-size: 3rem;
+        font-weight: 700;
+        color: #6366f1;
+    }
+
+    .heading-line {
+        background-color: #6366f1;
+        width: 3rem;
+        height: 1px;
+    }
+} */
